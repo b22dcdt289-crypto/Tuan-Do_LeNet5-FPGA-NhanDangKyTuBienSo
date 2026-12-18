@@ -4,7 +4,7 @@
 
 Nhận dạng ký tự biển số xe thời gian thực bằng lượng tử hóa và xử lý dòng.
 
-[Xem mô phỏng RTL](mo_phong_rtl_20261124/README.md) · [Xem thuyết minh waveform](mo_phong_rtl_20261124/minh_hoa_waveform/output/pdf/GIAI_THICH_WAVEFORM_LENET_FPGA.pdf) · [Tải dữ liệu VNLP](#dữ-liệu-vnlp)
+[Kịch bản demo 3 phút](docs/kich_ban_demo_3_phut.md) · [Xem mô phỏng RTL](mo_phong_rtl_20261124/README.md) · [Xem thuyết minh waveform](mo_phong_rtl_20261124/minh_hoa_waveform/output/pdf/GIAI_THICH_WAVEFORM_LENET_FPGA.pdf) · [Tải dữ liệu VNLP](#dữ-liệu-vnlp)
 
 ## Kiến trúc
 
