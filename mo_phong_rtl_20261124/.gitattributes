@@ -1,0 +1,7 @@
+# Preserve the byte-level SHA-256 values in SOURCE_MANIFEST.json.
+/rtl/*.sv -text
+/generated/* -text
+
+# Preserve simulation traces and keep generated traces out of text diffs.
+*.wdb binary
+*.vcd binary

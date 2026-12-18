@@ -1,0 +1,37 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/max_pool_ref/xsim_script.tcl
+# xsim {max_pool_ref} -wdb {waveforms/max_pool.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/max_pool.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/max_pool.tcl
+## set cfg [current_wave_config]
+## if {$cfg eq ""} {create_wave_config}
+## log_wave {/tb_max_pool_reference/clk}
+## add_wave {/tb_max_pool_reference/clk}
+## log_wave {/tb_max_pool_reference/valid_in}
+## add_wave {/tb_max_pool_reference/valid_in}
+## log_wave {/tb_max_pool_reference/a}
+## add_wave {/tb_max_pool_reference/a}
+## log_wave {/tb_max_pool_reference/b}
+## add_wave {/tb_max_pool_reference/b}
+## log_wave {/tb_max_pool_reference/c}
+## add_wave {/tb_max_pool_reference/c}
+## log_wave {/tb_max_pool_reference/d}
+## add_wave {/tb_max_pool_reference/d}
+## log_wave {/tb_max_pool_reference/valid_out}
+## add_wave {/tb_max_pool_reference/valid_out}
+## log_wave {/tb_max_pool_reference/maximum}
+## add_wave {/tb_max_pool_reference/maximum}
+## log_wave {/tb_max_pool_reference/checked}
+## add_wave {/tb_max_pool_reference/checked}
+## run all
+MAX_POOL_REFERENCE_PASS cases=256 integrated_in_current_cnn=0
+$finish called at time : 10300 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_max_pool_reference.sv" Line 27
+## save_wave_config {waveconfigs/max_pool.wcfg}
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:22:07 2026...

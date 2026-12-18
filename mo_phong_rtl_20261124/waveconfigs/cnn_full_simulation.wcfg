@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="waveforms/cnn_full_simulation.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_rtl_suite" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting><ZoomStartTime time="0fs" /><ZoomEndTime time="1038500000000fs" /><Cursor1Time time="0fs" /></zoom_setting><column_width_setting><NameColumnWidth column_width="250" /><ValueColumnWidth column_width="160" /></column_width_setting><WVObjectSize size="20" />
+   <wvobject fp_name="/tb_rtl_suite/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/sample" type="array">
+      <obj_property name="ElementShortName">sample[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sample[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/scheduler_state" type="array">
+      <obj_property name="ElementShortName">scheduler_state[4:0]</obj_property>
+      <obj_property name="ObjectShortName">scheduler_state[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/active_layer" type="array">
+      <obj_property name="ElementShortName">active_layer[2:0]</obj_property>
+      <obj_property name="ObjectShortName">active_layer[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/chunks" type="array">
+      <obj_property name="ElementShortName">chunks[6:0]</obj_property>
+      <obj_property name="ObjectShortName">chunks[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/load_busy" type="logic">
+      <obj_property name="ElementShortName">load_busy</obj_property>
+      <obj_property name="ObjectShortName">load_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/input_sample" type="array">
+      <obj_property name="ElementShortName">input_sample[7:0]</obj_property>
+      <obj_property name="ObjectShortName">input_sample[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/output_group" type="array">
+      <obj_property name="ElementShortName">output_group[4:0]</obj_property>
+      <obj_property name="ObjectShortName">output_group[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/active_output" type="array">
+      <obj_property name="ElementShortName">active_output[7:0]</obj_property>
+      <obj_property name="ObjectShortName">active_output[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/activated_value" type="array">
+      <obj_property name="ElementShortName">activated_value[7:0]</obj_property>
+      <obj_property name="ObjectShortName">activated_value[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/pool_sum" type="array">
+      <obj_property name="ElementShortName">pool_sum[10:0]</obj_property>
+      <obj_property name="ObjectShortName">pool_sum[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/pool_result" type="array">
+      <obj_property name="ElementShortName">pool_result[7:0]</obj_property>
+      <obj_property name="ObjectShortName">pool_result[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/valid" type="logic">
+      <obj_property name="ElementShortName">valid</obj_property>
+      <obj_property name="ObjectShortName">valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/logit_idx" type="array">
+      <obj_property name="ElementShortName">logit_idx[4:0]</obj_property>
+      <obj_property name="ObjectShortName">logit_idx[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/logit" type="array">
+      <obj_property name="ElementShortName">logit[31:0]</obj_property>
+      <obj_property name="ObjectShortName">logit[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/pred" type="array">
+      <obj_property name="ElementShortName">pred[4:0]</obj_property>
+      <obj_property name="ObjectShortName">pred[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/cycles" type="array">
+      <obj_property name="ElementShortName">cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cycles[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/checked_values" type="array">
+      <obj_property name="ElementShortName">checked_values[31:0]</obj_property>
+      <obj_property name="ObjectShortName">checked_values[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/loaded_pixels" type="array">
+      <obj_property name="ElementShortName">loaded_pixels[31:0]</obj_property>
+      <obj_property name="ObjectShortName">loaded_pixels[31:0]</obj_property>
+   </wvobject>
+</wave_config>

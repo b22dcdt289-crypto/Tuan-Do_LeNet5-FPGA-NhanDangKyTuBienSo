@@ -1,0 +1,77 @@
+{
+  "hardware_project": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M",
+  "architecture": "LeNet-K3 6/16/120/84/30, INT8, Tanh LUT, signed average pooling, 8 MAC lanes",
+  "clock_hz": 50000000,
+  "uart_baud": 5000000,
+  "samples": 27,
+  "files": [
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\LiveDe10UartBoard.sv",
+      "snapshot": "rtl\\LiveDe10UartBoard.sv",
+      "sha256": "846ae6295531e1a814eb55c1bfadbc1ad1132bc141003bfa5fb7beb40c7d278f"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\OcrBenchCoreK3_parallel8.sv",
+      "snapshot": "rtl\\OcrBenchCoreK3_parallel8.sv",
+      "sha256": "a41086e3426307a5b43c2937da15a8ebdcc8fe5ccad4f1ad405a67acf67c5649"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\biases.hex",
+      "snapshot": "generated\\biases.hex",
+      "sha256": "b0af78a3e21d0dfbf788317cd6d7d9cd2c5dd959666bde8a671289ab8fa5ef3d"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\biases_parallel8.hex",
+      "snapshot": "generated\\biases_parallel8.hex",
+      "sha256": "ba8b23392d6e428f3a95f5213e23f52ca9ec1a3aa8755ea096cf394fa369b9e8"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\calibration_deployment.json",
+      "snapshot": "generated\\calibration_deployment.json",
+      "sha256": "a3bdf3339b20c2c04425c59a422ab070cd8677b68e05b8422731b2db5f04f478"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\confusion_meta.hex",
+      "snapshot": "generated\\confusion_meta.hex",
+      "sha256": "86896d01873bf2aae0ff45eebc95bdcdf5dd23216d50e1ffa3bcd537ca8771c9"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\confusion_posterior_q15.hex",
+      "snapshot": "generated\\confusion_posterior_q15.hex",
+      "sha256": "6c95cf4b3230789edb19743f2024efe2a381a28f77385e367d0d58280c973c5c"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\exp_q15.hex",
+      "snapshot": "generated\\exp_q15.hex",
+      "sha256": "8277b942eca51f9c29094d90769d024461a141e41f64d1a08cf89218c05281a5"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\quant_manifest.json",
+      "snapshot": "generated\\quant_manifest.json",
+      "sha256": "89368725efcdd2abf4013998a1fb052f8ca85b19598d14b8ba2b4e9a07f36a2f"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\shifts.hex",
+      "snapshot": "generated\\shifts.hex",
+      "sha256": "58d1fb11251adb69f297410aba7f11e8afe47a79c7f1d6c1076750e4eb5c77ff"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\tanh.hex",
+      "snapshot": "generated\\tanh.hex",
+      "sha256": "3ded95b52065292b04718788dd722711671a25c78a5cafded4c138b2df2eb518"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\weights.hex",
+      "snapshot": "generated\\weights.hex",
+      "sha256": "b737e1211bcbc58872d940fd7805376d3a0f2993aaf3f305a9573f99cfea6bd7"
+    },
+    {
+      "source": "D:\\TOTNGHIEP\\test_toc_do_70fps_20261124\\fpga_5M\\generated\\weights_parallel8.hex",
+      "snapshot": "generated\\weights_parallel8.hex",
+      "sha256": "05d181883a815ca033ac951235ff96d82f955a7284823799336b34cad3a9db3c"
+    }
+  ],
+  "reference": "independent NumPy integer tensors, all 27 previous frozen logits verified",
+  "max_pool": "separate non-integrated reference only",
+  "winograd": "not implemented; kernel view is ROM lane packing; input view is U8-to-INT8 chunk loading"
+}

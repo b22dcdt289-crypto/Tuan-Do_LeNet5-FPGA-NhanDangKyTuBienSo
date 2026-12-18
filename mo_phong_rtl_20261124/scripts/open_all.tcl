@@ -1,0 +1,14 @@
+cd [file normalize [file join [file dirname [info script]] ..]]
+set wave_open_log [open {results/gui_open_log.txt} w]
+if {[catch {open_wave_database {waveforms/max_pool.wdb}; open_wave_config {waveconfigs/max_pool.wcfg}} msg]} {puts $wave_open_log "ERROR max_pool: $msg"} else {puts $wave_open_log "OPENED max_pool"}
+if {[catch {open_wave_database {waveforms/output_simulation.wdb}; open_wave_config {waveconfigs/output_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR output_simulation: $msg"} else {puts $wave_open_log "OPENED output_simulation"}
+if {[catch {open_wave_database {waveforms/kernel_transform_simulation.wdb}; open_wave_config {waveconfigs/kernel_transform_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR kernel_transform_simulation: $msg"} else {puts $wave_open_log "OPENED kernel_transform_simulation"}
+if {[catch {open_wave_database {waveforms/inputtransform_simulation.wdb}; open_wave_config {waveconfigs/inputtransform_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR inputtransform_simulation: $msg"} else {puts $wave_open_log "OPENED inputtransform_simulation"}
+if {[catch {open_wave_database {waveforms/post_processing_simulation.wdb}; open_wave_config {waveconfigs/post_processing_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR post_processing_simulation: $msg"} else {puts $wave_open_log "OPENED post_processing_simulation"}
+if {[catch {open_wave_database {waveforms/input_conv2_6_tile_simulation.wdb}; open_wave_config {waveconfigs/input_conv2_6_tile_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR input_conv2_6_tile_simulation: $msg"} else {puts $wave_open_log "OPENED input_conv2_6_tile_simulation"}
+if {[catch {open_wave_database {waveforms/output_conv2_2group_simulation.wdb}; open_wave_config {waveconfigs/output_conv2_2group_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR output_conv2_2group_simulation: $msg"} else {puts $wave_open_log "OPENED output_conv2_2group_simulation"}
+if {[catch {open_wave_database {waveforms/fc23_argmax_simulation.wdb}; open_wave_config {waveconfigs/fc23_argmax_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR fc23_argmax_simulation: $msg"} else {puts $wave_open_log "OPENED fc23_argmax_simulation"}
+if {[catch {open_wave_database {waveforms/scheduler_simulation.wdb}; open_wave_config {waveconfigs/scheduler_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR scheduler_simulation: $msg"} else {puts $wave_open_log "OPENED scheduler_simulation"}
+if {[catch {open_wave_database {waveforms/average_pool_current.wdb}; open_wave_config {waveconfigs/average_pool_current.wcfg}} msg]} {puts $wave_open_log "ERROR average_pool_current: $msg"} else {puts $wave_open_log "OPENED average_pool_current"}
+if {[catch {open_wave_database {waveforms/cnn_full_simulation.wdb}; open_wave_config {waveconfigs/cnn_full_simulation.wcfg}} msg]} {puts $wave_open_log "ERROR cnn_full_simulation: $msg"} else {puts $wave_open_log "OPENED cnn_full_simulation"}
+close $wave_open_log

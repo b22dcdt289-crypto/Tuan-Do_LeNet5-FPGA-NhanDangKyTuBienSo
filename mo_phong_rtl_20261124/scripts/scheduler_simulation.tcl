@@ -1,0 +1,41 @@
+set cfg [current_wave_config]
+if {$cfg eq ""} {create_wave_config}
+log_wave {/tb_rtl_suite/clk}
+add_wave {/tb_rtl_suite/clk}
+log_wave {/tb_rtl_suite/sample}
+add_wave {/tb_rtl_suite/sample}
+log_wave {/tb_rtl_suite/scheduler_state}
+add_wave {/tb_rtl_suite/scheduler_state}
+log_wave {/tb_rtl_suite/active_layer}
+add_wave {/tb_rtl_suite/active_layer}
+log_wave {/tb_rtl_suite/host}
+add_wave {/tb_rtl_suite/host}
+log_wave {/tb_rtl_suite/chunks}
+add_wave {/tb_rtl_suite/chunks}
+log_wave {/tb_rtl_suite/load_busy}
+add_wave {/tb_rtl_suite/load_busy}
+log_wave {/tb_rtl_suite/dut/busy}
+add_wave {/tb_rtl_suite/dut/busy}
+log_wave {/tb_rtl_suite/dut/ox}
+add_wave {/tb_rtl_suite/dut/ox}
+log_wave {/tb_rtl_suite/dut/oy}
+add_wave {/tb_rtl_suite/dut/oy}
+log_wave {/tb_rtl_suite/output_group}
+add_wave {/tb_rtl_suite/output_group}
+log_wave {/tb_rtl_suite/dut/issued_tap}
+add_wave {/tb_rtl_suite/dut/issued_tap}
+log_wave {/tb_rtl_suite/dut/consumed_tap}
+add_wave {/tb_rtl_suite/dut/consumed_tap}
+log_wave {/tb_rtl_suite/dut/save_lane}
+add_wave {/tb_rtl_suite/dut/save_lane}
+log_wave {/tb_rtl_suite/dut/pool_idx}
+add_wave {/tb_rtl_suite/dut/pool_idx}
+log_wave {/tb_rtl_suite/dut/pool_tap}
+add_wave {/tb_rtl_suite/dut/pool_tap}
+log_wave {/tb_rtl_suite/dut/cycles}
+add_wave {/tb_rtl_suite/dut/cycles}
+log_wave {/tb_rtl_suite/done}
+add_wave {/tb_rtl_suite/done}
+run all
+save_wave_config {waveconfigs/scheduler_simulation.wcfg}
+quit

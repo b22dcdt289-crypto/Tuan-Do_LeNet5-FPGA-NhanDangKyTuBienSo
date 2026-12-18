@@ -1,0 +1,93 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/uart_latest/xsim_script.tcl
+# xsim {uart_latest} -wdb {waveforms/post_processing_simulation.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/post_processing_simulation.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/post_processing_simulation.tcl
+## set cfg [current_wave_config]
+## if {$cfg eq ""} {create_wave_config}
+## log_wave {/tb_uart_latest/clk}
+## add_wave {/tb_uart_latest/clk}
+## log_wave {/tb_uart_latest/rx}
+## add_wave {/tb_uart_latest/rx}
+## log_wave {/tb_uart_latest/tx}
+## add_wave {/tb_uart_latest/tx}
+## log_wave {/tb_uart_latest/dut/control_state}
+## add_wave {/tb_uart_latest/dut/control_state}
+## log_wave {/tb_uart_latest/dut/core_done}
+## add_wave {/tb_uart_latest/dut/core_done}
+## log_wave {/tb_uart_latest/dut/score_valid}
+## add_wave {/tb_uart_latest/dut/score_valid}
+## log_wave {/tb_uart_latest/dut/score_index}
+## add_wave {/tb_uart_latest/dut/score_index}
+## log_wave {/tb_uart_latest/dut/score_data}
+## add_wave {/tb_uart_latest/dut/score_data}
+## log_wave {/tb_uart_latest/dut/raw_class}
+## add_wave {/tb_uart_latest/dut/raw_class}
+## log_wave {/tb_uart_latest/dut/class_index}
+## add_wave {/tb_uart_latest/dut/class_index}
+## log_wave {/tb_uart_latest/dut/exp_sum}
+## add_wave {/tb_uart_latest/dut/exp_sum}
+## log_wave {/tb_uart_latest/dut/probability_q15}
+## add_wave {/tb_uart_latest/dut/probability_q15}
+## log_wave {/tb_uart_latest/dut/confidence_bin}
+## add_wave {/tb_uart_latest/dut/confidence_bin}
+## log_wave {/tb_uart_latest/dut/support_q}
+## add_wave {/tb_uart_latest/dut/support_q}
+## log_wave {/tb_uart_latest/dut/blend_q}
+## add_wave {/tb_uart_latest/dut/blend_q}
+## log_wave {/tb_uart_latest/dut/adjusted_probability_q}
+## add_wave {/tb_uart_latest/dut/adjusted_probability_q}
+## log_wave {/tb_uart_latest/dut/top1_class}
+## add_wave {/tb_uart_latest/dut/top1_class}
+## log_wave {/tb_uart_latest/dut/top2_class}
+## add_wave {/tb_uart_latest/dut/top2_class}
+## log_wave {/tb_uart_latest/dut/top3_class}
+## add_wave {/tb_uart_latest/dut/top3_class}
+## log_wave {/tb_uart_latest/dut/top1_probability}
+## add_wave {/tb_uart_latest/dut/top1_probability}
+## log_wave {/tb_uart_latest/dut/top2_probability}
+## add_wave {/tb_uart_latest/dut/top2_probability}
+## log_wave {/tb_uart_latest/dut/top3_probability}
+## add_wave {/tb_uart_latest/dut/top3_probability}
+## log_wave {/tb_uart_latest/dut/character_accepted}
+## add_wave {/tb_uart_latest/dut/character_accepted}
+## log_wave {/tb_uart_latest/dut/plate_accepted}
+## add_wave {/tb_uart_latest/dut/plate_accepted}
+## log_wave {/tb_uart_latest/dut/response_status}
+## add_wave {/tb_uart_latest/dut/response_status}
+## log_wave {/tb_uart_latest/dut/accepted_mask}
+## add_wave {/tb_uart_latest/dut/accepted_mask}
+## log_wave {/tb_uart_latest/received_count}
+## add_wave {/tb_uart_latest/received_count}
+## run all
+UART_GLYPH_OK frame=66 position=0 raw=4 pred=4 q15=32151 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=1 raw=2 pred=2 q15=32174 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=2 raw=10 pred=10 q15=32768 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=3 raw=1 pred=1 q15=32186 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=4 raw=1 pred=1 q15=32186 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=5 raw=8 pred=8 q15=32069 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=6 raw=3 pred=3 q15=32146 accepted=1 cycles=50914
+UART_GLYPH_OK frame=66 position=7 raw=2 pred=2 q15=32174 accepted=1 cycles=50914
+UART_PLATE_TIME_NS frame=66 elapsed=21532960
+UART_BAD_CRC_REJECTED frame=85 position=0
+UART_GLYPH_OK frame=67 position=0 raw=3 pred=3 q15=32146 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=1 raw=0 pred=0 q15=32076 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=2 raw=10 pred=10 q15=32768 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=3 raw=2 pred=2 q15=32174 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=4 raw=9 pred=9 q15=32146 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=5 raw=1 pred=1 q15=32186 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=6 raw=4 pred=4 q15=32151 accepted=1 cycles=50914
+UART_GLYPH_OK frame=67 position=7 raw=6 pred=6 q15=32137 accepted=1 cycles=50914
+UART_PLATE_TIME_NS frame=67 elapsed=21532960
+UART_SIM_PASS valid_glyphs=16 bad_crc=1 replies=17
+$finish called at time : 46035320 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_uart_latest.sv" Line 135
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 234.812 ; gain = 0.000
+## save_wave_config {waveconfigs/post_processing_simulation.wcfg}
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:22:31 2026...

@@ -1,0 +1,45 @@
+set cfg [current_wave_config]
+if {$cfg eq ""} {create_wave_config}
+log_wave {/tb_rtl_suite/clk}
+add_wave {/tb_rtl_suite/clk}
+log_wave {/tb_rtl_suite/sample}
+add_wave {/tb_rtl_suite/sample}
+log_wave {/tb_rtl_suite/scheduler_state}
+add_wave {/tb_rtl_suite/scheduler_state}
+log_wave {/tb_rtl_suite/active_layer}
+add_wave {/tb_rtl_suite/active_layer}
+log_wave {/tb_rtl_suite/chunks}
+add_wave {/tb_rtl_suite/chunks}
+log_wave {/tb_rtl_suite/load_busy}
+add_wave {/tb_rtl_suite/load_busy}
+log_wave {/tb_rtl_suite/input_sample}
+add_wave {/tb_rtl_suite/input_sample}
+log_wave {/tb_rtl_suite/output_group}
+add_wave {/tb_rtl_suite/output_group}
+log_wave {/tb_rtl_suite/active_output}
+add_wave {/tb_rtl_suite/active_output}
+log_wave {/tb_rtl_suite/activated_value}
+add_wave {/tb_rtl_suite/activated_value}
+log_wave {/tb_rtl_suite/pool_sum}
+add_wave {/tb_rtl_suite/pool_sum}
+log_wave {/tb_rtl_suite/pool_result}
+add_wave {/tb_rtl_suite/pool_result}
+log_wave {/tb_rtl_suite/valid}
+add_wave {/tb_rtl_suite/valid}
+log_wave {/tb_rtl_suite/logit_idx}
+add_wave {/tb_rtl_suite/logit_idx}
+log_wave {/tb_rtl_suite/logit}
+add_wave {/tb_rtl_suite/logit}
+log_wave {/tb_rtl_suite/pred}
+add_wave {/tb_rtl_suite/pred}
+log_wave {/tb_rtl_suite/done}
+add_wave {/tb_rtl_suite/done}
+log_wave {/tb_rtl_suite/dut/cycles}
+add_wave {/tb_rtl_suite/dut/cycles}
+log_wave {/tb_rtl_suite/checked_values}
+add_wave {/tb_rtl_suite/checked_values}
+log_wave {/tb_rtl_suite/loaded_pixels}
+add_wave {/tb_rtl_suite/loaded_pixels}
+run all
+save_wave_config {waveconfigs/cnn_full_simulation.wcfg}
+quit

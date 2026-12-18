@@ -1,0 +1,57 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/rtl_suite/xsim_script.tcl
+# xsim {rtl_suite} -testplusarg LIMIT_2 -wdb {waveforms/scheduler_simulation.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/scheduler_simulation.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/scheduler_simulation.tcl
+## set cfg [current_wave_config]
+## if {$cfg eq ""} {create_wave_config}
+## log_wave {/tb_rtl_suite/clk}
+## add_wave {/tb_rtl_suite/clk}
+## log_wave {/tb_rtl_suite/sample}
+## add_wave {/tb_rtl_suite/sample}
+## log_wave {/tb_rtl_suite/scheduler_state}
+## add_wave {/tb_rtl_suite/scheduler_state}
+## log_wave {/tb_rtl_suite/active_layer}
+## add_wave {/tb_rtl_suite/active_layer}
+## log_wave {/tb_rtl_suite/host}
+## add_wave {/tb_rtl_suite/host}
+## log_wave {/tb_rtl_suite/chunks}
+## add_wave {/tb_rtl_suite/chunks}
+## log_wave {/tb_rtl_suite/load_busy}
+## add_wave {/tb_rtl_suite/load_busy}
+## log_wave {/tb_rtl_suite/dut/busy}
+## add_wave {/tb_rtl_suite/dut/busy}
+## log_wave {/tb_rtl_suite/dut/ox}
+## add_wave {/tb_rtl_suite/dut/ox}
+## log_wave {/tb_rtl_suite/dut/oy}
+## add_wave {/tb_rtl_suite/dut/oy}
+## log_wave {/tb_rtl_suite/output_group}
+## add_wave {/tb_rtl_suite/output_group}
+## log_wave {/tb_rtl_suite/dut/issued_tap}
+## add_wave {/tb_rtl_suite/dut/issued_tap}
+## log_wave {/tb_rtl_suite/dut/consumed_tap}
+## add_wave {/tb_rtl_suite/dut/consumed_tap}
+## log_wave {/tb_rtl_suite/dut/save_lane}
+## add_wave {/tb_rtl_suite/dut/save_lane}
+## log_wave {/tb_rtl_suite/dut/pool_idx}
+## add_wave {/tb_rtl_suite/dut/pool_idx}
+## log_wave {/tb_rtl_suite/dut/pool_tap}
+## add_wave {/tb_rtl_suite/dut/pool_tap}
+## log_wave {/tb_rtl_suite/dut/cycles}
+## add_wave {/tb_rtl_suite/dut/cycles}
+## log_wave {/tb_rtl_suite/done}
+## add_wave {/tb_rtl_suite/done}
+## run all
+GLYPH_OK sample=0 logits=30 pred=4 cycles=50910 digest=35859700
+GLYPH_OK sample=1 logits=30 pred=2 cycles=50910 digest=37485139
+SIM_PASS samples=2 logits=60 all_intermediate_tensors_checked=1
+$finish called at time : 2076640 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_rtl_suite.sv" Line 151
+## save_wave_config {waveconfigs/scheduler_simulation.wcfg}
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:22:54 2026...

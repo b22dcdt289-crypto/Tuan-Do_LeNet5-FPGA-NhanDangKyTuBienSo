@@ -1,0 +1,87 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/rtl_suite/xsim_script.tcl
+# xsim {rtl_suite} -testplusarg LIMIT_27 -wdb {waveforms/cnn_full_simulation.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/cnn_full_simulation.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/cnn_full_simulation.tcl
+## set cfg [current_wave_config]
+## if {$cfg eq ""} {create_wave_config}
+## log_wave {/tb_rtl_suite/clk}
+## add_wave {/tb_rtl_suite/clk}
+## log_wave {/tb_rtl_suite/sample}
+## add_wave {/tb_rtl_suite/sample}
+## log_wave {/tb_rtl_suite/scheduler_state}
+## add_wave {/tb_rtl_suite/scheduler_state}
+## log_wave {/tb_rtl_suite/active_layer}
+## add_wave {/tb_rtl_suite/active_layer}
+## log_wave {/tb_rtl_suite/chunks}
+## add_wave {/tb_rtl_suite/chunks}
+## log_wave {/tb_rtl_suite/load_busy}
+## add_wave {/tb_rtl_suite/load_busy}
+## log_wave {/tb_rtl_suite/input_sample}
+## add_wave {/tb_rtl_suite/input_sample}
+## log_wave {/tb_rtl_suite/output_group}
+## add_wave {/tb_rtl_suite/output_group}
+## log_wave {/tb_rtl_suite/active_output}
+## add_wave {/tb_rtl_suite/active_output}
+## log_wave {/tb_rtl_suite/activated_value}
+## add_wave {/tb_rtl_suite/activated_value}
+## log_wave {/tb_rtl_suite/pool_sum}
+## add_wave {/tb_rtl_suite/pool_sum}
+## log_wave {/tb_rtl_suite/pool_result}
+## add_wave {/tb_rtl_suite/pool_result}
+## log_wave {/tb_rtl_suite/valid}
+## add_wave {/tb_rtl_suite/valid}
+## log_wave {/tb_rtl_suite/logit_idx}
+## add_wave {/tb_rtl_suite/logit_idx}
+## log_wave {/tb_rtl_suite/logit}
+## add_wave {/tb_rtl_suite/logit}
+## log_wave {/tb_rtl_suite/pred}
+## add_wave {/tb_rtl_suite/pred}
+## log_wave {/tb_rtl_suite/done}
+## add_wave {/tb_rtl_suite/done}
+## log_wave {/tb_rtl_suite/dut/cycles}
+## add_wave {/tb_rtl_suite/dut/cycles}
+## log_wave {/tb_rtl_suite/checked_values}
+## add_wave {/tb_rtl_suite/checked_values}
+## log_wave {/tb_rtl_suite/loaded_pixels}
+## add_wave {/tb_rtl_suite/loaded_pixels}
+## run all
+GLYPH_OK sample=0 logits=30 pred=4 cycles=50910 digest=35859700
+GLYPH_OK sample=1 logits=30 pred=2 cycles=50910 digest=37485139
+GLYPH_OK sample=2 logits=30 pred=10 cycles=50910 digest=36046393
+GLYPH_OK sample=3 logits=30 pred=1 cycles=50910 digest=39524532
+GLYPH_OK sample=4 logits=30 pred=1 cycles=50910 digest=39680898
+GLYPH_OK sample=5 logits=30 pred=8 cycles=50910 digest=39227746
+GLYPH_OK sample=6 logits=30 pred=3 cycles=50910 digest=38590142
+GLYPH_OK sample=7 logits=30 pred=2 cycles=50910 digest=38570699
+GLYPH_OK sample=8 logits=30 pred=2 cycles=50910 digest=39889913
+GLYPH_OK sample=9 logits=30 pred=5 cycles=50910 digest=39878048
+GLYPH_OK sample=10 logits=30 pred=11 cycles=50910 digest=41733949
+GLYPH_OK sample=11 logits=30 pred=8 cycles=50910 digest=40995413
+GLYPH_OK sample=12 logits=30 pred=8 cycles=50910 digest=41193730
+GLYPH_OK sample=13 logits=30 pred=1 cycles=50910 digest=39375612
+GLYPH_OK sample=14 logits=30 pred=6 cycles=50910 digest=41244092
+GLYPH_OK sample=15 logits=30 pred=1 cycles=50910 digest=39833827
+GLYPH_OK sample=16 logits=30 pred=3 cycles=50910 digest=39065011
+GLYPH_OK sample=17 logits=30 pred=0 cycles=50910 digest=39683403
+GLYPH_OK sample=18 logits=30 pred=10 cycles=50910 digest=39991243
+GLYPH_OK sample=19 logits=30 pred=2 cycles=50910 digest=39371946
+GLYPH_OK sample=20 logits=30 pred=9 cycles=50910 digest=40011042
+GLYPH_OK sample=21 logits=30 pred=1 cycles=50910 digest=39562003
+GLYPH_OK sample=22 logits=30 pred=4 cycles=50910 digest=38716659
+GLYPH_OK sample=23 logits=30 pred=6 cycles=50910 digest=39588298
+GLYPH_OK sample=24 logits=30 pred=3 cycles=50910 digest=39695880
+GLYPH_OK sample=25 logits=30 pred=1 cycles=50910 digest=39080440
+GLYPH_OK sample=26 logits=30 pred=19 cycles=50910 digest=39855267
+SIM_PASS samples=27 logits=810 all_intermediate_tensors_checked=1
+$finish called at time : 28031640 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_rtl_suite.sv" Line 151
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 221.219 ; gain = 0.000
+## save_wave_config {waveconfigs/cnn_full_simulation.wcfg}
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:22:50 2026...

@@ -1,0 +1,20 @@
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: D:/DXilinxVivado2019.1/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe --debug all --relax tb_rtl_suite --snapshot rtl_suite 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.OcrBenchCoreK3
+Compiling module work.tb_rtl_suite
+Built simulation snapshot rtl_suite
+
+****** Webtalk v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/xsim.dir/rtl_suite/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Dec  7 12:21:54 2026...

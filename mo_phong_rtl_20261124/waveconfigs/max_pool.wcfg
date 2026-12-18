@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="waveforms/max_pool.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_max_pool_reference" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting><ZoomStartTime time="0fs" /><ZoomEndTime time="5000000000fs" /><Cursor1Time time="0fs" /></zoom_setting><column_width_setting><NameColumnWidth column_width="250" /><ValueColumnWidth column_width="160" /></column_width_setting><WVObjectSize size="9" />
+   <wvobject fp_name="/tb_max_pool_reference/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/a" type="array">
+      <obj_property name="ElementShortName">a[7:0]</obj_property>
+      <obj_property name="ObjectShortName">a[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/b" type="array">
+      <obj_property name="ElementShortName">b[7:0]</obj_property>
+      <obj_property name="ObjectShortName">b[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/c" type="array">
+      <obj_property name="ElementShortName">c[7:0]</obj_property>
+      <obj_property name="ObjectShortName">c[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/d" type="array">
+      <obj_property name="ElementShortName">d[7:0]</obj_property>
+      <obj_property name="ObjectShortName">d[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/valid_out" type="logic">
+      <obj_property name="ElementShortName">valid_out</obj_property>
+      <obj_property name="ObjectShortName">valid_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/maximum" type="array">
+      <obj_property name="ElementShortName">maximum[7:0]</obj_property>
+      <obj_property name="ObjectShortName">maximum[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_max_pool_reference/checked" type="array">
+      <obj_property name="ElementShortName">checked[31:0]</obj_property>
+      <obj_property name="ObjectShortName">checked[31:0]</obj_property>
+   </wvobject>
+</wave_config>

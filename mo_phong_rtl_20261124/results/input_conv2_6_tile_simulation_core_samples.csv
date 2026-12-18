@@ -1,0 +1,2 @@
+sample,logits_compared,predicted,expected_class,core_cycles_50mhz,digest
+0,30,4,4,50910,35859700

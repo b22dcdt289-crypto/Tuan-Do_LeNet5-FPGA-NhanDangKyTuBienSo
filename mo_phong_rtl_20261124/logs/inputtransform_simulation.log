@@ -1,0 +1,42 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/rtl_suite/xsim_script.tcl
+# xsim {rtl_suite} -testplusarg LIMIT_1 -wdb {waveforms/inputtransform_simulation.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/inputtransform_simulation.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/scripts/inputtransform_simulation.tcl
+## set cfg [current_wave_config]
+## if {$cfg eq ""} {create_wave_config}
+## log_wave {/tb_rtl_suite/clk}
+## add_wave {/tb_rtl_suite/clk}
+## log_wave {/tb_rtl_suite/host}
+## add_wave {/tb_rtl_suite/host}
+## log_wave {/tb_rtl_suite/chunks}
+## add_wave {/tb_rtl_suite/chunks}
+## log_wave {/tb_rtl_suite/load_busy}
+## add_wave {/tb_rtl_suite/load_busy}
+## log_wave {/tb_rtl_suite/dut/chunk_latch}
+## add_wave {/tb_rtl_suite/dut/chunk_latch}
+## log_wave {/tb_rtl_suite/dut/write_pos}
+## add_wave {/tb_rtl_suite/dut/write_pos}
+## log_wave {/tb_rtl_suite/dut/load_addr}
+## add_wave {/tb_rtl_suite/dut/load_addr}
+## log_wave {/tb_rtl_suite/dut/payload_latch}
+## add_wave {/tb_rtl_suite/dut/payload_latch}
+## log_wave {/tb_rtl_suite/loaded_int8}
+## add_wave {/tb_rtl_suite/loaded_int8}
+## log_wave {/tb_rtl_suite/loaded_pixels}
+## add_wave {/tb_rtl_suite/loaded_pixels}
+## log_wave {/tb_rtl_suite/digest}
+## add_wave {/tb_rtl_suite/digest}
+## run all
+GLYPH_OK sample=0 logits=30 pred=4 cycles=50910 digest=35859700
+SIM_PASS samples=1 logits=30 all_intermediate_tensors_checked=1
+$finish called at time : 1038440 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_rtl_suite.sv" Line 151
+## save_wave_config {waveconfigs/inputtransform_simulation.wcfg}
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:22:20 2026...

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="waveforms/inputtransform_simulation.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_rtl_suite" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting><ZoomStartTime time="0fs" /><ZoomEndTime time="22000000000fs" /><Cursor1Time time="0fs" /></zoom_setting><column_width_setting><NameColumnWidth column_width="250" /><ValueColumnWidth column_width="160" /></column_width_setting><WVObjectSize size="11" />
+   <wvobject fp_name="/tb_rtl_suite/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/host" type="array">
+      <obj_property name="ElementShortName">host[143:0]</obj_property>
+      <obj_property name="ObjectShortName">host[143:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/chunks" type="array">
+      <obj_property name="ElementShortName">chunks[6:0]</obj_property>
+      <obj_property name="ObjectShortName">chunks[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/load_busy" type="logic">
+      <obj_property name="ElementShortName">load_busy</obj_property>
+      <obj_property name="ObjectShortName">load_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/chunk_latch" type="array">
+      <obj_property name="ElementShortName">chunk_latch[5:0]</obj_property>
+      <obj_property name="ObjectShortName">chunk_latch[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/write_pos" type="array">
+      <obj_property name="ElementShortName">write_pos[3:0]</obj_property>
+      <obj_property name="ObjectShortName">write_pos[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/load_addr" type="array">
+      <obj_property name="ElementShortName">load_addr[9:0]</obj_property>
+      <obj_property name="ObjectShortName">load_addr[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/payload_latch" type="array">
+      <obj_property name="ElementShortName">payload_latch[127:0]</obj_property>
+      <obj_property name="ObjectShortName">payload_latch[127:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/loaded_int8" type="array">
+      <obj_property name="ElementShortName">loaded_int8[7:0]</obj_property>
+      <obj_property name="ObjectShortName">loaded_int8[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/loaded_pixels" type="array">
+      <obj_property name="ElementShortName">loaded_pixels[31:0]</obj_property>
+      <obj_property name="ObjectShortName">loaded_pixels[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/digest" type="array">
+      <obj_property name="ElementShortName">digest[31:0]</obj_property>
+      <obj_property name="ObjectShortName">digest[31:0]</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,10 @@
+{
+  "source_run": "C:\\Users\\OS\\Documents\\Codex\\2026-09-21\\b-n-c-k-t-n\\uart_image_link\\one_row_recovery_20261101_v4",
+  "checkpoint_sha256": "fc9dca0b9447e625acfd3c3161c18bba50130561eb83ccc61aced0ec23c7faff",
+  "source": "synthetic_calibration_only",
+  "rom_sha256": {
+    "exp_q15.hex": "8277b942eca51f9c29094d90769d024461a141e41f64d1a08cf89218c05281a5",
+    "confusion_meta.hex": "86896d01873bf2aae0ff45eebc95bdcdf5dd23216d50e1ffa3bcd537ca8771c9",
+    "confusion_posterior_q15.hex": "6c95cf4b3230789edb19743f2024efe2a381a28f77385e367d0d58280c973c5c"
+  }
+}

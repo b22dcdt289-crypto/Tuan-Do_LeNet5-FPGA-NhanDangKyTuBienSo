@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="491" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 491" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="491"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-491)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="491" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="0" y="426" width="1200" height="65" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,18%,29%); fill-rule: evenodd;"/>
+			<text x="25" y="462" style="font-family: ArialBold; font-size: 23px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,924) scale(1,-1)">09  FC2 FC3 và lựa chọn lớp bằng Argmax</text>
+			<text x="25" y="439" style="font-family: Arial; font-size: 14px;fill: rgb(84%,90%,96%); stroke:none;" transform="translate(0,878) scale(1,-1)">RTL đang triển khai</text>
+			<text x="25" y="402" style="font-family: ArialBold; font-size: 15px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,804) scale(1,-1)">Tín hiệu / giá trị</text>
+			<path d="M 238,387 L 238,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="212.6982421875" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 001.40</text>
+			<path d="M 393.666667,387 L 393.666667,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="368.36490885416765" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 007.58</text>
+			<path d="M 549.333333,387 L 549.333333,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="524.0315755208323" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 013.77</text>
+			<path d="M 705,387 L 705,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="679.6982421875" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 019.95</text>
+			<path d="M 860.666667,387 L 860.666667,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="835.3649088541677" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 026.13</text>
+			<path d="M 1016.333333,387 L 1016.333333,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="991.0315755208323" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 032.32</text>
+			<path d="M 1172,387 L 1172,95 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="1146.6982421875" y="394" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,788) scale(1,-1)">1 038.50</text>
+			<text x="1038.21044921875" y="408" style="font-family: Arial; font-size: 13px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,816) scale(1,-1)">Thời gian tuyệt đối (µs)</text>
+			<path d="M 20,341 L 1172,341 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="353" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,706) scale(1,-1)">active_layer</text>
+			<rect x="238.0" y="349" width="1.7622641509433947" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="239.7623 358, 243.7623 367, 966.8501 367, 970.8501 358, 966.8501 349, 243.7623 349" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="601.6912092265414" y="353.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,707) scale(1,-1)">3</text>
+			<polygon points="970.8501 358, 974.8501 367, 1168 367, 1172 358, 1168 349, 974.8501 349" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1067.8100771510697" y="353.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,707) scale(1,-1)">4</text>
+			<path d="M 20,306 L 1172,306 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="318" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,636) scale(1,-1)">group_id</text>
+			<rect x="238.0" y="314" width="1.7622641509433947" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="239.7623 323, 243.7623 332, 302.2248 332, 306.2248 323, 302.2248 314, 243.7623 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="269.37854076292956" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">0</text>
+			<polygon points="306.2248 323, 310.2248 332, 368.6873 332, 372.6873 323, 368.6873 314, 310.2248 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="335.84107445565195" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">1</text>
+			<polygon points="372.6873 323, 376.6873 332, 435.1499 332, 439.1499 323, 435.1499 314, 376.6873 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="402.30360814837434" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">2</text>
+			<polygon points="439.1499 323, 443.1499 332, 501.6124 332, 505.6124 323, 501.6124 314, 443.1499 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="468.76614184109667" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">3</text>
+			<polygon points="505.6124 323, 509.6124 332, 568.0749 332, 572.0749 323, 568.0749 314, 509.6124 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="535.2286755338191" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">4</text>
+			<polygon points="572.0749 323, 576.0749 332, 634.5375 332, 638.5375 323, 634.5375 314, 576.0749 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="601.6912092265414" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">5</text>
+			<polygon points="638.5375 323, 642.5375 332, 701 332, 705 323, 701 314, 642.5375 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="668.1537429192638" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">6</text>
+			<polygon points="705 323, 709 332, 767.4625 332, 771.4625 323, 767.4625 314, 709 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="734.6162766119862" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">7</text>
+			<polygon points="771.4625 323, 775.4625 332, 833.9251 332, 837.9251 323, 833.9251 314, 775.4625 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="801.0788103047086" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">8</text>
+			<polygon points="837.9251 323, 841.9251 332, 900.3876 332, 904.3876 323, 900.3876 314, 841.9251 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="867.5413439974309" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">9</text>
+			<polygon points="904.3876 323, 908.3876 332, 966.8501 332, 970.8501 323, 966.8501 314, 908.3876 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="930.3888874557783" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">10</text>
+			<polygon points="970.8501 323, 974.8501 332, 1015.187 332, 1019.187 323, 1015.187 314, 974.8501 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="991.4033386065953" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">0</text>
+			<polygon points="1019.187 323, 1023.187 332, 1063.523 332, 1067.523 323, 1063.523 314, 1023.187 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1039.739726746757" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">1</text>
+			<polygon points="1067.523 323, 1071.523 332, 1111.859 332, 1115.859 323, 1111.859 314, 1071.523 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1088.0761148869187" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">2</text>
+			<polygon points="1115.859 323, 1119.859 332, 1168 332, 1172 323, 1168 314, 1119.859 314" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1140.3146593613124" y="318.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,637) scale(1,-1)">3</text>
+			<path d="M 20,271 L 1172,271 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="283" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,566) scale(1,-1)">logit_valid</text>
+			<path d="M 238,280 L 1014.654987,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1014.654987,280 L 1014.654987,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1014.654987,296 L 1018.683019,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1018.683019,296 L 1018.683019,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1018.683019,280 L 1062.991375,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1062.991375,280 L 1062.991375,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1062.991375,296 L 1067.019407,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1067.019407,296 L 1067.019407,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1067.019407,280 L 1111.327763,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1111.327763,280 L 1111.327763,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1111.327763,296 L 1115.355795,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1115.355795,296 L 1115.355795,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1115.355795,280 L 1159.664151,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1159.664151,280 L 1159.664151,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1159.664151,296 L 1162.685175,296 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1162.685175,296 L 1162.685175,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1162.685175,280 L 1172,280 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 20,236 L 1172,236 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="248" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,496) scale(1,-1)">logit_index</text>
+			<rect x="238.0" y="244" width="1.7622641509433947" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="239.7623 253, 243.7623 262, 297.6933 262, 301.6933 253, 297.6933 244, 243.7623 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="267.1127725688595" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">7</text>
+			<rect x="301.6932614555256" y="244" width="4.531536388140182" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="306.2248 253, 310.2248 262, 364.1558 262, 368.1558 253, 364.1558 244, 310.2248 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="329.9603160272069" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">15</text>
+			<rect x="368.155795148248" y="244" width="4.531536388140125" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="372.6873 253, 376.6873 262, 430.6183 262, 434.6183 253, 430.6183 244, 376.6873 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="396.4228497199292" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">23</text>
+			<rect x="434.6183288409703" y="244" width="4.531536388140182" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="439.1499 253, 443.1499 262, 497.0809 262, 501.0809 253, 497.0809 244, 443.1499 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="462.8853834126516" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">31</text>
+			<rect x="501.0808625336927" y="244" width="4.531536388140182" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="505.6124 253, 509.6124 262, 563.5434 262, 567.5434 253, 563.5434 244, 509.6124 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="532.962907339749" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">7</text>
+			<rect x="567.5433962264151" y="244" width="4.531536388140239" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="572.0749 253, 576.0749 262, 630.0059 262, 634.0059 253, 630.0059 244, 576.0749 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="595.8104507980964" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">15</text>
+			<rect x="634.0059299191375" y="244" width="4.531536388140012" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="638.5375 253, 642.5375 262, 696.4685 262, 700.4685 253, 696.4685 244, 642.5375 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="662.2729844908187" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">23</text>
+			<rect x="700.4684636118598" y="244" width="4.531536388140239" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="705 253, 709 262, 762.931 262, 766.931 253, 762.931 244, 709 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="728.7355181835411" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">31</text>
+			<rect x="766.9309973045822" y="244" width="4.531536388140125" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="771.4625 253, 775.4625 262, 829.3935 262, 833.3935 253, 829.3935 244, 775.4625 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="798.8130421106384" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">7</text>
+			<rect x="833.3935309973045" y="244" width="4.531536388140239" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="837.9251 253, 841.9251 262, 895.8561 262, 899.8561 253, 895.8561 244, 841.9251 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="861.6605855689859" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">15</text>
+			<rect x="899.856064690027" y="244" width="4.531536388140125" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="904.3876 253, 908.3876 262, 962.3186 262, 966.3186 253, 962.3186 244, 908.3876 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="928.1231192617082" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">23</text>
+			<rect x="966.3185983827493" y="244" width="4.531536388140125" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="970.8501 253, 974.8501 262, 1010.655 262, 1014.655 253, 1010.655 244, 974.8501 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="989.1375704125253" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">7</text>
+			<rect x="1014.654986522911" y="244" width="4.531536388140125" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1019.187 253, 1023.187 262, 1058.991 262, 1062.991 253, 1058.991 244, 1023.187 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1033.858968318312" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">15</text>
+			<rect x="1062.9913746630727" y="244" width="4.531536388140239" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1067.523 253, 1071.523 262, 1107.328 262, 1111.328 253, 1107.328 244, 1071.523 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1082.1953564584737" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">23</text>
+			<rect x="1111.3277628032345" y="244" width="4.531536388140239" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1115.859 253, 1119.859 262, 1155.664 262, 1159.664 253, 1155.664 244, 1119.859 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1130.5317445986354" y="248.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,497) scale(1,-1)">31</text>
+			<rect x="1159.6641509433962" y="244" width="3.5245283018866758" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1163.189 253, 1166.126 262, 1169.063 262, 1172 253, 1169.063 244, 1166.126 244" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<path d="M 20,201 L 1172,201 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="213" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,426) scale(1,-1)">logit INT32</text>
+			<rect x="238.0" y="209" width="0.7552560646900304" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="238.7553 218, 239.4266 227, 240.0979 227, 240.7693 218, 240.0979 209, 239.4266 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="240.76927223719676" y="209" width="64.44851752021563" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="305.2178 218, 305.8891 227, 306.5605 227, 307.2318 218, 306.5605 209, 305.8891 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="307.2318059299191" y="209" width="64.44851752021566" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="371.6803 218, 372.3517 227, 373.023 227, 373.6943 218, 373.023 209, 372.3517 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="373.6943396226415" y="209" width="64.4485175202156" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="438.1429 218, 438.8142 227, 439.4855 227, 440.1569 218, 439.4855 209, 438.8142 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="440.1568733153639" y="209" width="64.4485175202156" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="504.6054 218, 505.2767 227, 505.9481 227, 506.6194 218, 505.9481 209, 505.2767 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="506.6194070080862" y="209" width="64.44851752021566" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="571.0679 218, 571.7393 227, 572.4106 227, 573.0819 218, 572.4106 209, 571.7393 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="573.0819407008087" y="209" width="64.44851752021555" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="637.5305 218, 638.2018 227, 638.8731 227, 639.5445 218, 638.8731 209, 638.2018 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="639.544474393531" y="209" width="64.44851752021566" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="703.993 218, 704.6643 227, 705.3357 227, 706.007 218, 705.3357 209, 704.6643 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="706.0070080862533" y="209" width="64.44851752021566" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="770.4555 218, 771.1269 227, 771.7982 227, 772.4695 218, 771.7982 209, 771.1269 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="772.4695417789758" y="209" width="64.44851752021555" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="836.9181 218, 837.5894 227, 838.2607 227, 838.9321 218, 838.2607 209, 837.5894 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="838.9320754716981" y="209" width="64.44851752021566" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="903.3806 218, 904.0519 227, 904.7233 227, 905.3946 218, 904.7233 209, 904.0519 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<polygon points="905.3946 218, 909.3946 227, 962.3186 227, 966.3186 218, 962.3186 209, 909.3946 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="932.2416135392099" y="213.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,427) scale(1,-1)">0</text>
+			<rect x="966.3185983827493" y="209" width="2.0140161725067856" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="968.3326 218, 969.5075 227, 970.6823 227, 971.8571 218, 970.6823 209, 969.5075 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="971.8571428571429" y="209" width="46.32237196765493" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1018.18 218, 1018.851 227, 1019.522 227, 1020.194 218, 1019.522 209, 1018.851 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="1020.1935309973046" y="209" width="46.32237196765482" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1066.516 218, 1067.187 227, 1067.859 227, 1068.53 218, 1067.859 209, 1067.187 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="1068.5299191374663" y="209" width="46.322371967655045" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1114.852 218, 1115.524 227, 1116.195 227, 1116.866 218, 1116.195 209, 1115.524 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<polygon points="1116.866 218, 1120.866 227, 1155.664 227, 1159.664 218, 1155.664 209, 1120.866 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1134.650238876137" y="213.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,427) scale(1,-1)">0</text>
+			<rect x="1159.6641509433962" y="209" width="3.021024258760008" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1162.685 218, 1165.79 227, 1168.895 227, 1172 218, 1168.895 209, 1165.79 209" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<path d="M 20,166 L 1172,166 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="178" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,356) scale(1,-1)">best_score INT32</text>
+			<polygon points="238 183, 242 192, 1011.158 192, 1015.158 183, 1011.158 174, 242 174" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="588.2647921580188" y="178.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,357) scale(1,-1)">-2147483648</text>
+			<rect x="1015.1584905660377" y="174" width="2.0140161725067856" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1017.173 183, 1021.173 192, 1168 192, 1172 183, 1168 174, 1021.173 174" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1072.8963119630223" y="178.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,357) scale(1,-1)">116235</text>
+			<path d="M 20,131 L 1172,131 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="143" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,286) scale(1,-1)">pred</text>
+			<polygon points="238 148, 242 157, 1011.662 157, 1015.662 148, 1011.662 139, 242 139" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="623.2160070702072" y="143.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,287) scale(1,-1)">0</text>
+			<rect x="1015.6619946091644" y="139" width="1.5105121293801176" height="18" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(78%,87%,95%); fill-rule: evenodd;"/>
+			<polygon points="1017.173 148, 1021.173 157, 1168 157, 1172 148, 1168 139, 1021.173 139" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="1090.9712631348973" y="143.5" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,287) scale(1,-1)">4</text>
+			<path d="M 20,96 L 1172,96 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="23" y="108" style="font-family: Arial; font-size: 15px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,216) scale(1,-1)">done</text>
+			<path d="M 238,105 L 1164.195687,105 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1164.195687,105 L 1164.195687,121 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1164.195687,121 L 1164.699191,121 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 1164.699191,121 L 1164.699191,105 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1164.699191,105 L 1172,105 Z" style="stroke: rgb(7%,39%,70%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 239.762264,382 L 239.762264,95 Z" style="stroke: rgb(78%,35%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<circle cx="239.7622641509434" cy="358" r="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="236.4253500884434" y="354" style="font-family: ArialBold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,708) scale(1,-1)">1</text>
+			<circle cx="34" cy="68" r="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="30.941162109375" y="64" style="font-family: ArialBold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,128) scale(1,-1)">1</text>
+			<text x="51" y="64" style="font-family: ArialBold; font-size: 14px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,128) scale(1,-1)">FC2: 120→84</text>
+			<text x="51" y="47" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,94) scale(1,-1)">Có Tanh và lượng tử hóa</text>
+			<path d="M 970.850135,382 L 970.850135,95 Z" style="stroke: rgb(78%,35%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<circle cx="970.8501347708894" cy="288" r="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="967.5132207083894" y="284" style="font-family: ArialBold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,568) scale(1,-1)">2</text>
+			<circle cx="328" cy="68" r="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="324.941162109375" y="64" style="font-family: ArialBold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,128) scale(1,-1)">2</text>
+			<text x="345" y="64" style="font-family: ArialBold; font-size: 14px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,128) scale(1,-1)">FC3: 84→30</text>
+			<text x="345" y="47" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,94) scale(1,-1)">Xuất điểm INT32 chưa softmax</text>
+			<path d="M 1017.172507,382 L 1017.172507,95 Z" style="stroke: rgb(78%,35%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<circle cx="1017.1725067385445" cy="183" r="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="1013.8355926760445" y="179" style="font-family: ArialBold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,358) scale(1,-1)">3</text>
+			<circle cx="622" cy="68" r="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="618.941162109375" y="64" style="font-family: ArialBold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,128) scale(1,-1)">3</text>
+			<text x="639" y="64" style="font-family: ArialBold; font-size: 14px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,128) scale(1,-1)">Cập nhật cực đại</text>
+			<text x="639" y="47" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,94) scale(1,-1)">Lớp 4 đạt logit 116.235</text>
+			<path d="M 1164.195687,382 L 1164.195687,95 Z" style="stroke: rgb(78%,35%,7%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<circle cx="1164.1956873315364" cy="113" r="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="1160.8587732690364" y="109" style="font-family: ArialBold; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,218) scale(1,-1)">4</text>
+			<circle cx="916" cy="68" r="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,35%,7%); fill-rule: evenodd;"/>
+			<text x="912.941162109375" y="64" style="font-family: ArialBold; font-size: 11px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,128) scale(1,-1)">4</text>
+			<text x="933" y="64" style="font-family: ArialBold; font-size: 14px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,128) scale(1,-1)">Chốt kết quả Argmax</text>
+			<text x="933" y="47" style="font-family: Arial; font-size: 13px;fill: rgb(13%,21%,30%); stroke:none;" transform="translate(0,94) scale(1,-1)">Đọc pred=4 tại done=1</text>
+			<text x="24" y="12" style="font-family: Arial; font-size: 11px;fill: rgb(32%,40%,48%); stroke:none;" transform="translate(0,24) scale(1,-1)">XSim 2019.1 | fc23_argmax_simulation.vcd | Giá trị/thời gian lấy từ VCD; vùng tô đặc biểu thị chuyển nhanh.</text>
+		</g>
+	</g>
+</svg>

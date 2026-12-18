@@ -1,0 +1,10 @@
+# XSim local build and GUI state.
+.Xil/
+xsim.dir/
+/*.jou
+/*.log
+/*.pb
+/*.str
+/waveforms/*.jou
+/waveforms/*.log
+/results/gui_open_log.txt

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "max_pool",
+    "source_snapshot": "max_pool_ref",
+    "scope": "separate signed Max Pool reference; not integrated",
+    "vcd": "vcd\\max_pool.vcd"
+  },
+  {
+    "name": "output_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "Conv1 output / Tanh / feature map write",
+    "vcd": "vcd\\output_simulation.vcd"
+  },
+  {
+    "name": "kernel_transform_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "offline 8-lane ROM packing; no Winograd transform",
+    "vcd": "vcd\\kernel_transform_simulation.vcd"
+  },
+  {
+    "name": "inputtransform_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "U8-to-INT8 and 49 chunks x 16 pixels",
+    "vcd": "vcd\\inputtransform_simulation.vcd"
+  },
+  {
+    "name": "post_processing_simulation",
+    "source_snapshot": "uart_latest",
+    "scope": "complete UART / calibration / Top3 / accept / reject / bad CRC",
+    "vcd": "vcd\\post_processing_simulation.vcd"
+  },
+  {
+    "name": "input_conv2_6_tile_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "six input channel windows of 3x3; direct convolution",
+    "vcd": "vcd\\input_conv2_6_tile_simulation.vcd"
+  },
+  {
+    "name": "output_conv2_2group_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "two groups x eight output channels = sixteen Conv2 channels",
+    "vcd": "vcd\\output_conv2_2group_simulation.vcd"
+  },
+  {
+    "name": "fc23_argmax_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "FC2 120-to-84 / FC3 84-to-30 / signed argmax",
+    "vcd": "vcd\\fc23_argmax_simulation.vcd"
+  },
+  {
+    "name": "cnn_full_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "27 vectors / every intermediate tensor / 810 logits",
+    "vcd": "vcd\\cnn_full_simulation.vcd"
+  },
+  {
+    "name": "scheduler_simulation",
+    "source_snapshot": "rtl_suite",
+    "scope": "actual load / convolution / pooling / FC FSM; repeated inference",
+    "vcd": "vcd\\scheduler_simulation.vcd"
+  },
+  {
+    "name": "average_pool_current",
+    "source_snapshot": "rtl_suite",
+    "scope": "deployed signed average pooling with (sum+2) >>> 2",
+    "vcd": "vcd\\average_pool_current.vcd"
+  }
+]

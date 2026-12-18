@@ -1,0 +1,39 @@
+set cfg [current_wave_config]
+if {$cfg eq ""} {create_wave_config}
+log_wave {/tb_rtl_suite/clk}
+add_wave {/tb_rtl_suite/clk}
+log_wave {/tb_rtl_suite/sample}
+add_wave {/tb_rtl_suite/sample}
+log_wave {/tb_rtl_suite/scheduler_state}
+add_wave {/tb_rtl_suite/scheduler_state}
+log_wave {/tb_rtl_suite/active_layer}
+add_wave {/tb_rtl_suite/active_layer}
+log_wave {/tb_rtl_suite/output_group}
+add_wave {/tb_rtl_suite/output_group}
+log_wave {/tb_rtl_suite/dut/issued_tap}
+add_wave {/tb_rtl_suite/dut/issued_tap}
+log_wave {/tb_rtl_suite/dut/consumed_tap}
+add_wave {/tb_rtl_suite/dut/consumed_tap}
+log_wave {/tb_rtl_suite/active_output}
+add_wave {/tb_rtl_suite/active_output}
+log_wave {/tb_rtl_suite/lane0_accum}
+add_wave {/tb_rtl_suite/lane0_accum}
+log_wave {/tb_rtl_suite/lane7_accum}
+add_wave {/tb_rtl_suite/lane7_accum}
+log_wave {/tb_rtl_suite/activated_value}
+add_wave {/tb_rtl_suite/activated_value}
+log_wave {/tb_rtl_suite/valid}
+add_wave {/tb_rtl_suite/valid}
+log_wave {/tb_rtl_suite/logit_idx}
+add_wave {/tb_rtl_suite/logit_idx}
+log_wave {/tb_rtl_suite/logit}
+add_wave {/tb_rtl_suite/logit}
+log_wave {/tb_rtl_suite/dut/best_score}
+add_wave {/tb_rtl_suite/dut/best_score}
+log_wave {/tb_rtl_suite/pred}
+add_wave {/tb_rtl_suite/pred}
+log_wave {/tb_rtl_suite/done}
+add_wave {/tb_rtl_suite/done}
+run all
+save_wave_config {waveconfigs/fc23_argmax_simulation.wcfg}
+quit

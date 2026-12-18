@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="waveforms/scheduler_simulation.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_rtl_suite" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="19700000000fs" />
+      <ZoomEndTime time="20700000000fs" />
+      <Cursor1Time time="0fs" />
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="250" />
+      <ValueColumnWidth column_width="160" />
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wvobject fp_name="/tb_rtl_suite/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/sample" type="array">
+      <obj_property name="ElementShortName">sample[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sample[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/scheduler_state" type="array">
+      <obj_property name="ElementShortName">scheduler_state[4:0]</obj_property>
+      <obj_property name="ObjectShortName">scheduler_state[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/active_layer" type="array">
+      <obj_property name="ElementShortName">active_layer[2:0]</obj_property>
+      <obj_property name="ObjectShortName">active_layer[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/host" type="array">
+      <obj_property name="ElementShortName">host[143:0]</obj_property>
+      <obj_property name="ObjectShortName">host[143:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/chunks" type="array">
+      <obj_property name="ElementShortName">chunks[6:0]</obj_property>
+      <obj_property name="ObjectShortName">chunks[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/load_busy" type="logic">
+      <obj_property name="ElementShortName">load_busy</obj_property>
+      <obj_property name="ObjectShortName">load_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/ox" type="array">
+      <obj_property name="ElementShortName">ox[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ox[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/oy" type="array">
+      <obj_property name="ElementShortName">oy[4:0]</obj_property>
+      <obj_property name="ObjectShortName">oy[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/output_group" type="array">
+      <obj_property name="ElementShortName">output_group[4:0]</obj_property>
+      <obj_property name="ObjectShortName">output_group[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/issued_tap" type="array">
+      <obj_property name="ElementShortName">issued_tap[9:0]</obj_property>
+      <obj_property name="ObjectShortName">issued_tap[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/consumed_tap" type="array">
+      <obj_property name="ElementShortName">consumed_tap[9:0]</obj_property>
+      <obj_property name="ObjectShortName">consumed_tap[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/save_lane" type="array">
+      <obj_property name="ElementShortName">save_lane[2:0]</obj_property>
+      <obj_property name="ObjectShortName">save_lane[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/pool_idx" type="array">
+      <obj_property name="ElementShortName">pool_idx[10:0]</obj_property>
+      <obj_property name="ObjectShortName">pool_idx[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/pool_tap" type="array">
+      <obj_property name="ElementShortName">pool_tap[1:0]</obj_property>
+      <obj_property name="ObjectShortName">pool_tap[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/cycles" type="array">
+      <obj_property name="ElementShortName">cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cycles[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+</wave_config>

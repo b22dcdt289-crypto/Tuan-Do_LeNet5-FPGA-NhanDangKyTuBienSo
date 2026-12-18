@@ -1,0 +1,39 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/rtl_suite/xsim_script.tcl
+# xsim {rtl_suite} -testplusarg LIMIT_1 -wdb {minh_hoa_waveform/vcd/cnn_full_simulation.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/minh_hoa_waveform/scripts/export_cnn_full_simulation.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/minh_hoa_waveform/scripts/export_cnn_full_simulation.tcl
+## open_vcd {minh_hoa_waveform/vcd/cnn_full_simulation.vcd}
+## log_vcd [get_objects {/tb_rtl_suite/clk}]
+## log_vcd [get_objects {/tb_rtl_suite/sample}]
+## log_vcd [get_objects {/tb_rtl_suite/scheduler_state}]
+## log_vcd [get_objects {/tb_rtl_suite/active_layer}]
+## log_vcd [get_objects {/tb_rtl_suite/chunks}]
+## log_vcd [get_objects {/tb_rtl_suite/load_busy}]
+## log_vcd [get_objects {/tb_rtl_suite/input_sample}]
+## log_vcd [get_objects {/tb_rtl_suite/output_group}]
+## log_vcd [get_objects {/tb_rtl_suite/active_output}]
+## log_vcd [get_objects {/tb_rtl_suite/activated_value}]
+## log_vcd [get_objects {/tb_rtl_suite/pool_sum}]
+## log_vcd [get_objects {/tb_rtl_suite/pool_result}]
+## log_vcd [get_objects {/tb_rtl_suite/valid}]
+## log_vcd [get_objects {/tb_rtl_suite/logit_idx}]
+## log_vcd [get_objects {/tb_rtl_suite/logit}]
+## log_vcd [get_objects {/tb_rtl_suite/pred}]
+## log_vcd [get_objects {/tb_rtl_suite/done}]
+## log_vcd [get_objects {/tb_rtl_suite/dut/cycles}]
+## log_vcd [get_objects {/tb_rtl_suite/checked_values}]
+## log_vcd [get_objects {/tb_rtl_suite/loaded_pixels}]
+## run all
+GLYPH_OK sample=0 logits=30 pred=4 cycles=50910 digest=35859700
+SIM_PASS samples=1 logits=30 all_intermediate_tensors_checked=1
+$finish called at time : 1038440 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_rtl_suite.sv" Line 151
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:23:44 2026...

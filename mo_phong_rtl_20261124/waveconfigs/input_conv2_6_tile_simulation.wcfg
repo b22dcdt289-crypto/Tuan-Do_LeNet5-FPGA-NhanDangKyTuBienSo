@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="waveforms/input_conv2_6_tile_simulation.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_rtl_suite" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting><ZoomStartTime time="486400000000fs" /><ZoomEndTime time="490000000000fs" /><Cursor1Time time="486400000000fs" /></zoom_setting><column_width_setting><NameColumnWidth column_width="250" /><ValueColumnWidth column_width="160" /></column_width_setting><WVObjectSize size="14" />
+   <wvobject fp_name="/tb_rtl_suite/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/sample" type="array">
+      <obj_property name="ElementShortName">sample[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sample[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/scheduler_state" type="array">
+      <obj_property name="ElementShortName">scheduler_state[4:0]</obj_property>
+      <obj_property name="ObjectShortName">scheduler_state[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/active_layer" type="array">
+      <obj_property name="ElementShortName">active_layer[2:0]</obj_property>
+      <obj_property name="ObjectShortName">active_layer[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/ox" type="array">
+      <obj_property name="ElementShortName">ox[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ox[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/oy" type="array">
+      <obj_property name="ElementShortName">oy[4:0]</obj_property>
+      <obj_property name="ObjectShortName">oy[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/ic" type="array">
+      <obj_property name="ElementShortName">ic[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ic[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/kx" type="array">
+      <obj_property name="ElementShortName">kx[1:0]</obj_property>
+      <obj_property name="ObjectShortName">kx[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/ky" type="array">
+      <obj_property name="ElementShortName">ky[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ky[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/conv2_addr" type="array">
+      <obj_property name="ElementShortName">conv2_addr[10:0]</obj_property>
+      <obj_property name="ObjectShortName">conv2_addr[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/conv2_six_windows" type="array">
+      <obj_property name="ElementShortName">conv2_six_windows[431:0]</obj_property>
+      <obj_property name="ObjectShortName">conv2_six_windows[431:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/input_sample" type="array">
+      <obj_property name="ElementShortName">input_sample[7:0]</obj_property>
+      <obj_property name="ObjectShortName">input_sample[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/issued_tap" type="array">
+      <obj_property name="ElementShortName">issued_tap[9:0]</obj_property>
+      <obj_property name="ObjectShortName">issued_tap[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rtl_suite/dut/consumed_tap" type="array">
+      <obj_property name="ElementShortName">consumed_tap[9:0]</obj_property>
+      <obj_property name="ObjectShortName">consumed_tap[9:0]</obj_property>
+   </wvobject>
+</wave_config>

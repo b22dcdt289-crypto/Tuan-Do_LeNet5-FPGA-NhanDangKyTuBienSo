@@ -1,0 +1,27 @@
+
+****** xsim v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/max_pool_ref/xsim_script.tcl
+# xsim {max_pool_ref} -wdb {minh_hoa_waveform/vcd/max_pool.wdb} -autoloadwcfg -tclbatch {D:/TOTNGHIEP/mo_phong_rtl_20261124/minh_hoa_waveform/scripts/export_max_pool.tcl} -onfinish stop -onerror quit
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source D:/TOTNGHIEP/mo_phong_rtl_20261124/minh_hoa_waveform/scripts/export_max_pool.tcl
+## open_vcd {minh_hoa_waveform/vcd/max_pool.vcd}
+## log_vcd [get_objects {/tb_max_pool_reference/clk}]
+## log_vcd [get_objects {/tb_max_pool_reference/valid_in}]
+## log_vcd [get_objects {/tb_max_pool_reference/a}]
+## log_vcd [get_objects {/tb_max_pool_reference/b}]
+## log_vcd [get_objects {/tb_max_pool_reference/c}]
+## log_vcd [get_objects {/tb_max_pool_reference/d}]
+## log_vcd [get_objects {/tb_max_pool_reference/valid_out}]
+## log_vcd [get_objects {/tb_max_pool_reference/maximum}]
+## log_vcd [get_objects {/tb_max_pool_reference/checked}]
+## run all
+MAX_POOL_REFERENCE_PASS cases=256 integrated_in_current_cnn=0
+$finish called at time : 10300 ns : File "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_max_pool_reference.sv" Line 27
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 12:23:12 2026...

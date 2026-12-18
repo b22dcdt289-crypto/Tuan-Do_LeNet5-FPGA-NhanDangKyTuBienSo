@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="waveforms/post_processing_simulation.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_uart_latest" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting><ZoomStartTime time="3917000000000fs" /><ZoomEndTime time="3945000000000fs" /><Cursor1Time time="3917000000000fs" /></zoom_setting><column_width_setting><NameColumnWidth column_width="250" /><ValueColumnWidth column_width="160" /></column_width_setting><WVObjectSize size="27" />
+   <wvobject fp_name="/tb_uart_latest/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/rx" type="logic">
+      <obj_property name="ElementShortName">rx</obj_property>
+      <obj_property name="ObjectShortName">rx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/tx" type="logic">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/control_state" type="array">
+      <obj_property name="ElementShortName">control_state[4:0]</obj_property>
+      <obj_property name="ObjectShortName">control_state[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/core_done" type="logic">
+      <obj_property name="ElementShortName">core_done</obj_property>
+      <obj_property name="ObjectShortName">core_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/score_valid" type="logic">
+      <obj_property name="ElementShortName">score_valid</obj_property>
+      <obj_property name="ObjectShortName">score_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/score_index" type="array">
+      <obj_property name="ElementShortName">score_index[4:0]</obj_property>
+      <obj_property name="ObjectShortName">score_index[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/score_data" type="array">
+      <obj_property name="ElementShortName">score_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">score_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/raw_class" type="array">
+      <obj_property name="ElementShortName">raw_class[4:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_class[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/class_index" type="array">
+      <obj_property name="ElementShortName">class_index[4:0]</obj_property>
+      <obj_property name="ObjectShortName">class_index[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/exp_sum" type="array">
+      <obj_property name="ElementShortName">exp_sum[20:0]</obj_property>
+      <obj_property name="ObjectShortName">exp_sum[20:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/probability_q15" type="array">
+      <obj_property name="ElementShortName">probability_q15[0:29][15:0]</obj_property>
+      <obj_property name="ObjectShortName">probability_q15[0:29][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/confidence_bin" type="array">
+      <obj_property name="ElementShortName">confidence_bin[2:0]</obj_property>
+      <obj_property name="ObjectShortName">confidence_bin[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/support_q" type="array">
+      <obj_property name="ElementShortName">support_q[15:0]</obj_property>
+      <obj_property name="ObjectShortName">support_q[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/blend_q" type="array">
+      <obj_property name="ElementShortName">blend_q[15:0]</obj_property>
+      <obj_property name="ObjectShortName">blend_q[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/adjusted_probability_q" type="array">
+      <obj_property name="ElementShortName">adjusted_probability_q[15:0]</obj_property>
+      <obj_property name="ObjectShortName">adjusted_probability_q[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/top1_class" type="array">
+      <obj_property name="ElementShortName">top1_class[4:0]</obj_property>
+      <obj_property name="ObjectShortName">top1_class[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/top2_class" type="array">
+      <obj_property name="ElementShortName">top2_class[4:0]</obj_property>
+      <obj_property name="ObjectShortName">top2_class[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/top3_class" type="array">
+      <obj_property name="ElementShortName">top3_class[4:0]</obj_property>
+      <obj_property name="ObjectShortName">top3_class[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/top1_probability" type="array">
+      <obj_property name="ElementShortName">top1_probability[15:0]</obj_property>
+      <obj_property name="ObjectShortName">top1_probability[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/top2_probability" type="array">
+      <obj_property name="ElementShortName">top2_probability[15:0]</obj_property>
+      <obj_property name="ObjectShortName">top2_probability[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/top3_probability" type="array">
+      <obj_property name="ElementShortName">top3_probability[15:0]</obj_property>
+      <obj_property name="ObjectShortName">top3_probability[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/character_accepted" type="logic">
+      <obj_property name="ElementShortName">character_accepted</obj_property>
+      <obj_property name="ObjectShortName">character_accepted</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/plate_accepted" type="logic">
+      <obj_property name="ElementShortName">plate_accepted</obj_property>
+      <obj_property name="ObjectShortName">plate_accepted</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/response_status" type="array">
+      <obj_property name="ElementShortName">response_status[7:0]</obj_property>
+      <obj_property name="ObjectShortName">response_status[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/dut/accepted_mask" type="array">
+      <obj_property name="ElementShortName">accepted_mask[7:0]</obj_property>
+      <obj_property name="ObjectShortName">accepted_mask[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_uart_latest/received_count" type="array">
+      <obj_property name="ElementShortName">received_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">received_count[31:0]</obj_property>
+   </wvobject>
+</wave_config>

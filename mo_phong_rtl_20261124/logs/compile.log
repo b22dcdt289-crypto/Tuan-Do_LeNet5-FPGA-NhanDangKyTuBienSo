@@ -1,0 +1,13 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/TOTNGHIEP/mo_phong_rtl_20261124/rtl/OcrBenchCoreK3_parallel8.sv" into library work
+INFO: [VRFC 10-311] analyzing module OcrBenchCoreK3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/TOTNGHIEP/mo_phong_rtl_20261124/rtl/LiveDe10UartBoard.sv" into library work
+INFO: [VRFC 10-311] analyzing module UartRxFast
+INFO: [VRFC 10-311] analyzing module UartTxFast
+INFO: [VRFC 10-311] analyzing module LiveDe10UartBoard
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_rtl_suite.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_rtl_suite
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_uart_latest.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_uart_latest
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/TOTNGHIEP/mo_phong_rtl_20261124/tb/tb_max_pool_reference.sv" into library work
+INFO: [VRFC 10-311] analyzing module max_pool_reference
+INFO: [VRFC 10-311] analyzing module tb_max_pool_reference

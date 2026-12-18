@@ -1,0 +1,136 @@
+{
+  "samples": 27,
+  "input": "28x28 U8, no ground-truth label in RTL",
+  "checkpoint_sha256": "fc9dca0b9447e625acfd3c3161c18bba50130561eb83ccc61aced0ec23c7faff",
+  "source_weights_sha256": "b737e1211bcbc58872d940fd7805376d3a0f2993aaf3f305a9573f99cfea6bd7",
+  "packed_weights_sha256": "05d181883a815ca033ac951235ff96d82f955a7284823799336b34cad3a9db3c",
+  "packed_biases_sha256": "ba8b23392d6e428f3a95f5213e23f52ca9ec1a3aa8755ea096cf394fa369b9e8",
+  "expected_logits": "independent Python INT8 model, all 30 unmasked INT32 logits",
+  "camera_images_used_for_training": false,
+  "vectors": [
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 0
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 1
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 2
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 3
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 4
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 5
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 6
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00000",
+      "position": 7
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 0
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 1
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 2
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 3
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 4
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 5
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 6
+    },
+    {
+      "source": "synthetic_validation",
+      "plate_id": "validation_00001",
+      "position": 7
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 0
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 1
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 2
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 3
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 4
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 5
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 6
+    },
+    {
+      "source": "saved_screen_camera",
+      "position": 7
+    },
+    {
+      "source": "boundary",
+      "id": "all_black"
+    },
+    {
+      "source": "boundary",
+      "id": "all_white"
+    },
+    {
+      "source": "boundary",
+      "id": "random_pixels"
+    }
+  ]
+}
